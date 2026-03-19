@@ -1,0 +1,60 @@
+# hmi-acquire-mcap 配置文件
+
+app:
+  name: hmi-acquire-mcap
+  version: 2.0.0
+  description: MCAP 采集服务
+  debug: false
+  enable_docs: true
+
+server:
+  host: 0.0.0.0
+  advertise_host: 127.0.0.1
+  port: 50004
+  reload: false
+  base_url: /api/hmi-acquire-mcap/v2/
+
+logging:
+  level: INFO
+  file_path: /data/hmi/logs
+  rotation: 10 MB
+  retention: 3
+
+cors:
+  origins: ["*"]
+  allow_credentials: false
+  allow_methods: ["*"]
+  allow_headers: ["*"]
+
+agent:
+  capability_report_url: http://127.0.0.1:50000/api/collect-handler/v2/capabilities
+  capability_report_self_host: 127.0.0.1
+  report_interval_seconds: 1
+  request_timeout_seconds: 5
+
+robot_info:
+  source_priority:
+    - http
+    - file
+  http_url: http://127.0.0.1:81/mainApi/robotInfo/queryRobotInfo
+  request_timeout_seconds: 3
+  sqlite_path: /opt/ros/issWeb/data/database.db
+  tq_info_path: /data/hmi/version/tq_info.yaml
+
+paths:
+  topic_config: scripts/config/topic_config.json
+
+record:
+  storage: mcap
+  output_subdir: record
+  stop_timeout_seconds: 10
+  env_setup_script: /home/ros/setup_env.sh
+
+compatibility:
+  default_end_effector_type: LMG-90
+  normalize_end_effector_dash: true
+
+modules:
+  collect:
+    support: true
+    config: []

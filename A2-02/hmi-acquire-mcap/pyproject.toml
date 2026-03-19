@@ -1,0 +1,35 @@
+[tool.poetry]
+name = "hmi-acquire-mcap"
+version = "2.0.0"
+description = "HMI MCAP acquisition service"
+authors = ["Tianqing"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "0.104.1"
+uvicorn = {extras = ["standard"], version = "0.24.0"}
+httpx = "0.25.2"
+PyYAML = "6.0.2"
+loguru = "0.7.1"
+pydantic = "2.5.3"
+
+[tool.poetry.group.dev.dependencies]
+black = "23.12.1"
+flake8 = "7.0.0"
+
+[tool.poetry.scripts]
+start = "src.main:main"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+
+[tool.flake8]
+max-line-length = 100
+extend-ignore = ["E203", "W503"]

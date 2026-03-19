@@ -1,0 +1,36 @@
+{
+    "Artisan 0202": {
+        "head": {
+            "sensor_type": "rgbd",
+            "camera_type": "d435",
+            "camera_fps": "30"
+        },
+        "hand_left": {
+            "sensor_type": "rgbd",
+            "camera_type": "d405",
+            "camera_fps": "30"
+        },
+        "hand_right": {
+            "sensor_type": "rgbd",
+            "camera_type": "d405",
+            "camera_fps": "30"
+        }
+    },
+    "A2-02": {
+        "head": {
+            "sensor_type": "rgbd",
+            "camera_type": "d435",
+            "camera_fps": "30"
+        },
+        "hand_left": {
+            "sensor_type": "rgbd",
+            "camera_type": "d405",
+            "camera_fps": "30"
+        },
+        "hand_right": {
+            "sensor_type": "rgbd",
+            "camera_type": "d405",
+            "camera_fps": "30"
+        }
+    }
+}

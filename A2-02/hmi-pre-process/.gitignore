@@ -1,0 +1,44 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Poetry / pip
+*.egg-info/
+.python-version
+
+# Test & coverage
+.pytest_cache/
+.coverage*
+htmlcov/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs & runtime files
+logs/
+*.log
+
+# Local data / artifacts
+data/
+tmp/
+temp/
+
+# Build artifacts
+build/
+dist/
+
+# Environment / secrets
+.env
+.env.*
+*.lock
+hmi-pre-process/
+dist/

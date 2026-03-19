@@ -1,0 +1,23 @@
+server:
+    host: "0.0.0.0"
+    port: 50000
+    baseUrl: "/api/collect-handler/v2"
+    handlerName: "collect-handler"
+    reload: true
+
+agent:
+    host: "127.0.0.1"
+    port: 8000
+    basePath: "/api/agent/v2"
+    capabilitiesPath: "/capabilities"
+    recordStatusPath: "/record_task/status"
+    reportIntervalSeconds: 5  # 上报间隔时间（秒）
+    reportCount: -1           # 上报次数，-1 表示无限次
+    timeoutSeconds: 10
+    enabled: true
+
+logging:
+    dir: "/data/hmi/logs"
+    level: "INFO"
+    maxSize: "10 MB"
+    backupCount: 2

@@ -1,0 +1,26 @@
+{
+    "handlerName": "hmi-acquire-camera",
+    "log_dir": "/data/hmi/logs",
+    "host": "127.0.0.1",
+    "port": 50005,
+    "base_url": "/api/hmi-acquire-camera/v2/",
+    "ws_port": 50006,
+    "ws_base_url": "/media",
+    "modules": {
+        "collect": {
+            "support": true,
+            "config": []
+        },
+        "camera": {
+            "support": true,
+            "config": []
+        }
+    },
+    "capabilities_report": {
+        "host": "127.0.0.1",
+        "port": 50000,
+        "url": "/api/collect-handler/v2/capabilities",
+        "interval_ms": 1000,
+        "max_times": -1
+    }
+}

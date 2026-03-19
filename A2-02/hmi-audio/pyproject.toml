@@ -1,0 +1,66 @@
+[tool.poetry]
+name = "hmi-broadcast"
+version = "2.0.0"
+description = "HMI Broadcast Service - HTTP to WebSocket forwarding service"
+authors = ["Tianqing"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "0.104.1"
+uvicorn = {extras = ["standard"], version = "0.24.0"}
+websockets = "11.0.3"
+aiohttp = "3.9.1"
+PyYAML = "6.0.2"
+loguru = "0.7.1"
+pydantic = "2.5.3"
+pydantic-settings = "2.1.0"
+python-dotenv = "1.0.0"
+
+[tool.poetry.group.dev.dependencies]
+black = "23.12.1"
+flake8 = "7.0.0"
+
+[tool.poetry.scripts]
+start = "uvicorn src.main:app --host 0.0.0.0 --port 8080"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ['py39']
+include = '\.pyi?$'
+extend-exclude = '''
+/(
+  # directories
+  \.eggs
+  | \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | build
+  | dist
+)/
+'''
+
+[tool.flake8]
+max-line-length = 100
+extend-ignore = ["E203", "W503"]
+exclude = [
+    ".git",
+    "__pycache__",
+    ".pytest_cache",
+    "build",
+    "dist",
+    "*.egg-info",
+    "venv",
+    ".venv",
+]
+[[tool.poetry.source]]
+name = "tsinghua"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+priority = "primary"

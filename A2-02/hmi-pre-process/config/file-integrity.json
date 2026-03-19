@@ -1,0 +1,55 @@
+{
+    "Artisan 0202": {
+        "camera": {
+            "hand_left": {
+                "color": {},
+                "depth": {}
+            },
+            "hand_right": {
+                "color": {},
+                "depth": {}
+            },
+            "head": {
+                "color": {},
+                "depth": {}
+            }
+        },
+        "parameters": {},
+        "record": {
+            "gripper-commands": {},
+            "gripper-states": {},
+            "joint-commands": {},
+            "joint-states": {},
+            "raw_joints.h5": {}
+        },
+        "meta_info.json": {}
+    },
+    "A2-02": {
+        "default": {
+            "camera": {
+                "hand_left": {
+                    "color": {},
+                    "depth": {}
+                },
+                "hand_right": {
+                    "color": {},
+                    "depth": {}
+                },
+                "head": {
+                    "color": {},
+                    "depth": {}
+                }
+            },
+            "parameters": {},
+            "record": {
+                "gripper-commands": {},
+                "gripper-states": {},
+                "joint-commands": {},
+                "joint-states": {},
+                "raw_joints.h5": {}
+            },
+            "meta_info.json": {}
+        },
+        "ee_type": {}
+    }
+}

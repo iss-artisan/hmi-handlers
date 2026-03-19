@@ -1,0 +1,38 @@
+[tool.poetry]
+name = "pre-process-handler"
+version = "2.0.0"
+description = "HMI pre-process handler (v2)"
+authors = ["artisan-data-platform"]
+readme = "README.md"
+packages = [{ include = "*", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = "^0.104.1"
+uvicorn = {extras = ["standard"], version = "^0.24.0"}
+pydantic = "^2.5.0"
+httpx = "^0.25.1"
+apscheduler = "^3.10.4"
+loguru = "^0.7.3"
+pyyaml = "^6.0.2"
+h5py = "^3.13.0"
+mcap = "^1.2.2"
+numpy = "^2.2.3"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.5"
+pytest-asyncio = "^0.25.3"
+black = "^23.11.0"
+flake8 = "^6.1.0"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[[tool.poetry.source]]
+name = "tsinghua"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+priority = "primary"

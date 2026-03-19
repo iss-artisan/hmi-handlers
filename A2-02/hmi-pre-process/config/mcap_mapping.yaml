@@ -1,0 +1,34 @@
+# 与 joint_name.json 一致：robot 按 machineType，gripper 按 eeType 独立配置
+# 注意：不支持 default 回退；若未配置对应类型将直接报错并停止预处理
+
+robot:
+    A2-02:
+        states:
+            topic: "/agiros_joint_states"
+            type: "bot_custom_interface/msg/AGIRosJointState"
+        commands:
+            topic: "/agiros_joint_commands"
+            type: "bot_custom_interface/msg/AGIRosJointCommand"
+    A2-01:
+        states:
+            topic: "/agiros_joint_states"
+            type: "custom_msgs/msg/AGIRosJointState"
+        commands:
+            topic: "/agiros_joint_commands"
+            type: "custom_msgs/msg/AGIRosJointCommand"
+
+gripper:
+    LMG-90:
+        states:
+            topic: "/agiros/hands/states"
+            type: "bot_custom_interface/msg/AGIRosJointStateV2"
+        commands:
+            topic: "/agiros/hands/commands"
+            type: "bot_custom_interface/msg/AGIRosJointCommandV2"
+    ee01:
+        states:
+            topic: "/agiros/hands/states"
+            type: "custom_msgs/msg/AGIRosJointStateV2"
+        commands:
+            topic: "/agiros/hands/commands"
+            type: "custom_msgs/msg/AGIRosJointCommandV2"

@@ -1,0 +1,49 @@
+"modules":
+    {
+        "robotInfo": { "support": true, "config": [] },
+        "batteryStatus": { "support": true, "config": [] },
+        "motorStatus": { "support": true, "config": [] },
+        "VRStatus": { "support": false, "config": [] },
+        "faultInfo": { "support": true, "config": [] },
+        "status":{ "support": true, "config": [] },
+        "control":
+            {
+                "support": true,
+                "config":
+                    [
+                        {
+                            "name": "整体高度",
+                            "readonly": true,
+                            "valueUnit": "mm",
+                        },
+                        {
+                            "name": "头部俯仰",
+                            "valueType": "float",
+                            "min": -0.17453,
+                            "max": 0.261799,
+                            "valueUnit": "rad",
+                        },
+                        {
+                            "name": "头部旋转",
+                            "valueType": "float",
+                            "min": -0.698132,
+                            "max": 0.698132,
+                            "valueUnit": "rad",
+                        },
+                        {
+                            "name": "腰部俯仰",
+                            "valueType": "float",
+                            "min": -1.3788,
+                            "max": 0,
+                            "valueUnit": "rad",
+                        },
+                        {
+                            "name": "升降杠高度",
+                            "valueType": "float",
+                            "min": -0.4,
+                            "max": 0,
+                            "valueUnit": "m",
+                        },
+                    ],
+            },
+    }

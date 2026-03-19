@@ -1,0 +1,44 @@
+{
+    "head": {
+        "SN": "",
+        "fps": 30,
+        "color": {
+            "width": 1280,
+            "height": 720,
+            "format": "RGB8"
+        },
+        "depth": {
+            "width": 640,
+            "height": 480,
+            "format": "Z16"
+        }
+    },
+    "hand_left": {
+        "SN": "",
+        "fps": 30,
+        "color": {
+            "width": 640,
+            "height": 480,
+            "format": "RGB8"
+        },
+        "depth": {
+            "width": 640,
+            "height": 480,
+            "format": "Z16"
+        }
+    },
+    "hand_right": {
+        "SN": "",
+        "fps": 30,
+        "color": {
+            "width": 640,
+            "height": 480,
+            "format": "RGB8"
+        },
+        "depth": {
+            "width": 640,
+            "height": 480,
+            "format": "Z16"
+        }
+    }
+}

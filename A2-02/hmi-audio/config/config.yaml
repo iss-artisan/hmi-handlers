@@ -1,0 +1,79 @@
+# HMI Broadcast 配置文件
+# 统一配置文件，包含所有应用配置
+
+# 应用配置
+app:
+    name: audio-handler
+    version: 2.0.0
+    description: HMI语音播报服务
+    debug: false
+    enable_docs: true
+
+# 服务器配置
+server:
+    host: 127.0.0.1
+    port: 50002
+    reload: true
+    api_prefix: /api/audio-handler/v2
+
+# CORS 配置
+cors:
+    origins: ["*"]
+    allow_credentials: false
+    allow_methods: ["*"]
+    allow_headers: ["*"]
+
+# 日志配置
+logging:
+    level: INFO
+    file_path: /data/hmi/logs
+    rotation: "10 MB"
+    retention: 2
+
+# WebSocket 客户端配置
+websocket:
+    uri: ws://127.0.0.1:12222/ws/api
+    headers:
+        x-topics: hospital
+        x-api-key: test-api-key
+    reconnect_interval: 5
+    max_retries: -1 # -1 表示无限重试
+    ping_interval: 30
+    ping_timeout: 10
+
+# TTS 播报配置
+tts:
+    default_volume: 100
+    request_timeout: 30
+
+# 语音播报配置（业务配置）
+voice_announcements:
+    "本体运行正常": /data/hmi/hmi-status/normal_operation.wav
+    "电机状态异常": /data/hmi/hmi-status/motor_abnormal.wav
+    "采集任务结束,预校验通过": /data/hmi/hmi-status/task_complete_success.wav
+    "采集任务结束,预校验失败": /data/hmi/hmi-status/task_complete_failed.wav
+    "电量不足,请及时充电": /data/hmi/hmi-status/battery_low.wav
+    "本体连接异常": /data/hmi/hmi-status/connection_abnormal.wav
+    "5": /data/hmi/hmi-status/countdown_5.wav
+    "4": /data/hmi/hmi-status/countdown_4.wav
+    "3": /data/hmi/hmi-status/countdown_3.wav
+    "2": /data/hmi/hmi-status/countdown_2.wav
+    "1": /data/hmi/hmi-status/countdown_1.wav
+
+# 模块配置
+modules:
+    audio:
+        support: true
+        config: []
+
+# Agent 客户端配置（与 Agent 服务器的交互）
+# capability_report_count: 上报次数，-1 表示无限次；即使某次成功也会继续上报直到 N 次
+# capability_report_interval: 上报间隔（秒）
+# 连续 N 次上报都失败时，将关闭当前进程
+agent:
+    ip: 127.0.0.1
+    port: 8000
+    request_timeout: 10
+    capability_report_url: /api/agent/v2/capabilities
+    capability_report_interval: 5
+    capability_report_count: 3   # -1 无限次上报

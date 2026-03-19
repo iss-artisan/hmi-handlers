@@ -1,0 +1,43 @@
+server:
+    host: "0.0.0.0"
+    port: 50001
+    baseUrl: "/api/pre-process-handler/v2"
+    handlerName: "pre-process-handler"
+    reload: false
+
+agent:
+    host: "127.0.0.1"
+    port: 8000
+    basePath: "/api/agent/v2"
+    capabilitiesPath: "/capabilities"
+    recordStatusPath: "/record_task/status"
+    reportIntervalSeconds: 5
+    # 上报次数：>0 表示固定次数；-1 表示无限次上报
+    reportTimes: 3
+    timeoutSeconds: 10
+    enabled: true
+
+robotInfo:
+    host: "127.0.0.1"
+    port: 81
+    path: "/mainApi/robotInfo/queryRobotInfo"
+    timeoutSeconds: 10
+    # robotInfo 请求失败或返回空时使用的默认值（须与 mcap_mapping 的 robot/gripper 键一致）
+    defaultMachineType: "A2-02"
+    defaultEeType: "LMG-90"
+
+mcap:
+    mappingFile: "config/mcap_mapping.yaml"
+    # 是否启用 gripper mcap（某些末端可能没有 gripper-commands/states）
+    enableGripper: true
+
+logging:
+    dir: "/data/hmi/logs"
+    level: "INFO"
+    maxSize: "10 MB"
+    backupCount: 2
+
+modules:
+    preProcess:
+        support: true
+        config: []

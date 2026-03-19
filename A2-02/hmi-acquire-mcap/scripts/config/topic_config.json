@@ -1,0 +1,94 @@
+{
+  "A2-01": {
+    "default": {
+      "joint-commands": {
+        "topic": "/agiros_joint_commands",
+        "required": true,
+        "description": "机器人关节控制指令"
+      },
+      "gripper-commands": {
+        "topic": "/agiros/hands/commands",
+        "required": true,
+        "description": "夹爪控制指令"
+      },
+      "joint-states": {
+        "topic": "/agiros_joint_states",
+        "required": true,
+        "description": "机器人关节状态"
+      },
+      "gripper-states": {
+        "topic": "/agiros/hands/states",
+        "required": true,
+        "description": "夹爪状态"
+      }
+    }
+  },
+  "A2-02": {
+    "LMG-90": {
+      "joint-commands": {
+        "topic": "/agiros_joint_commands",
+        "required": true,
+        "description": "机器人关节控制指令"
+      },
+      "gripper-commands": {
+        "topic": "/agiros/hands/commands",
+        "required": true,
+        "description": "夹爪控制指令"
+      },
+      "joint-states": {
+        "topic": "/agiros_joint_states",
+        "required": true,
+        "description": "机器人关节状态"
+      },
+      "gripper-states": {
+        "topic": "/agiros/hands/states",
+        "required": true,
+        "description": "夹爪状态"
+      }
+    },
+    "DEXTEROUS": {
+      "joint-commands": {
+        "topic": "/agiros_joint_commands",
+        "required": true,
+        "description": "机器人关节控制指令"
+      },
+      "dexterous-commands": {
+        "topic": "/hands_motion_ctl",
+        "required": true,
+        "description": "灵巧手控制指令"
+      },
+      "joint-states": {
+        "topic": "/agiros_joint_states",
+        "required": true,
+        "description": "机器人关节状态"
+      },
+      "dexterous-states": {
+        "topic": "/hands_states",
+        "required": true,
+        "description": "灵巧手状态"
+      }
+    },
+    "default": {
+      "joint-commands": {
+        "topic": "/agiros_joint_commands",
+        "required": true,
+        "description": "机器人关节控制指令"
+      },
+      "gripper-commands": {
+        "topic": "/agiros/hands/commands",
+        "required": true,
+        "description": "夹爪控制指令"
+      },
+      "joint-states": {
+        "topic": "/agiros_joint_states",
+        "required": true,
+        "description": "机器人关节状态"
+      },
+      "gripper-states": {
+        "topic": "/agiros/hands/states",
+        "required": true,
+        "description": "夹爪状态"
+      }
+    }
+  }
+}

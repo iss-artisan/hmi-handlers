@@ -1,0 +1,50 @@
+{
+    "robot": {
+        "A2-02": [
+            "joint31",
+            "joint32",
+            "joint33",
+            "joint34",
+            "joint51",
+            "joint52",
+            "joint53",
+            "joint54",
+            "joint55",
+            "joint56",
+            "joint57",
+            "joint61",
+            "joint62",
+            "joint63",
+            "joint64",
+            "joint65",
+            "joint66",
+            "joint67"
+        ],
+        "Artisan 0202": [
+            "joint31",
+            "joint32",
+            "joint33",
+            "joint34",
+            "joint51",
+            "joint52",
+            "joint53",
+            "joint54",
+            "joint55",
+            "joint56",
+            "joint57",
+            "joint61",
+            "joint62",
+            "joint63",
+            "joint64",
+            "joint65",
+            "joint66",
+            "joint67"
+        ]
+    },
+    "gripper": {
+        "LMG-90": [
+            "left_joint1",
+            "right_joint1"
+        ]
+    }
+}

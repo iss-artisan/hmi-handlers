@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "post-process-handler"
+version = "0.1.0"
+description = "Data post-processing logic for the platform"
+authors = [{name = "Your Team", email = "team@example.com"}]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+# 将 requirements.txt 内容迁移到这里（推荐）
+dependencies = [
+    "loguru==0.7.1",
+    "tenacity==9.0.0",
+    "portalocker==2.7.0",
+    "h5py==3.13.0",
+    "numpy~=2.2.4",
+    "boto3==1.41.5",
+    "opencv-python==4.12.0.88",
+    "moviepy==2.2.1",
+    "fastapi==0.104.1",
+    "uvicorn[standard]==0.24.0",
+    "pydantic==2.5.0",
+    "pydantic-settings==2.1.0",
+    "python-dotenv==1.0.0",
+    "httpx==0.25.2",
+    "aiohttp==3.13.3",
+    "toml==0.10.2"
+]
+
+[project.scripts]
+# 可选：提供命令行入口
+postprocess-run = "postprocess.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["postprocess*"]
+
+[[tool.poetry.source]]
+name = "tsinghua"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+priority = "primary"
